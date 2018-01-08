@@ -1,1 +1,1 @@
-1
+In this rotation we learned about the basics of electronics, including the names and schematics of the parts and Ohm's Law. 
