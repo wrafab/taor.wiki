@@ -1,2 +1,42 @@
 In this rotation we learned about the basics of electronics, including the names and schematics of the parts and Ohm's Law. 
-As practices for our knowledge in electric circuits, we pieced together different schematics on the tutorial. I used the 
+As practices for our knowledge in electric circuits, we pieced together different schematics on the tutorial. The pictures for my completed exercises are as follows:
+
+Exercise 1
+
+![Exercise 1](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2111.JPG)
+
+Exercise 2
+
+![Exercise 2](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2112.JPG)
+
+Exercise 3
+
+![Exercise 3](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2113.JPG)
+
+Exercise 4
+
+![Exercise 4](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2114.JPG)
+
+Exercise 5
+
+![Exercise 5](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2115.JPG)
+
+Exercise 6
+
+![Exercise 6](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2116.JPG)
+
+Exercise 7
+
+![Exercise 7](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2125.JPG)
+
+Exercise 8
+
+![Exercise 8](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2126.JPG)
+
+Exercise 9
+
+![Exercise 9](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2127.JPG)
+
+Exercise 10
+
+![Exercise 10](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2128.JPG) 
