@@ -11,3 +11,5 @@ I also changed the code for the Blink project, where I set the duration of on/of
 [Blink Random Time](https://youtu.be/XgP8vUS-phM)
 
 The code is [here](https://github.com/wrafab/taor/blob/gh-pages/Blink.ino).
+
+On the second 
