@@ -7,11 +7,11 @@ Exercise 1
 
 Exercise 2
 
-![Exercise 2](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2112.JPG)
+![Exercise 2](https://github.com/wrafab/taor/blob/gh-pages/advfab/FullSizeRender.JPG)
 
 Exercise 3
 
-![Exercise 3](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2113.JPG)
+![Exercise 3](https://github.com/wrafab/taor/blob/gh-pages/advfab/FullSizeRender (1).JPG)
 
 Exercise 4
 
