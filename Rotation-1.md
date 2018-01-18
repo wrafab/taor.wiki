@@ -11,7 +11,7 @@ Exercise 2
 
 Exercise 3
 
-![Exercise 3](https://github.com/wrafab/taor/blob/gh-pages/advfab/FullSizeRender (1).jpg)
+![Exercise 3](https://github.com/wrafab/taor/blob/gh-pages/advfab/FullSizeRender%20(1).jpg)
 
 Exercise 4
 
