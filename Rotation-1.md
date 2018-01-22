@@ -1,5 +1,5 @@
 In this rotation we learned about the basics of electronics, including the names and schematics of the parts and Ohm's Law. 
-As practices for our knowledge in electric circuits, we pieced together different schematics on the tutorial. The pictures for my completed exercises are as follows:
+As practices for our knowledge in electric circuits, we pieced together different schematics in the Electronics Kit. The pictures for my completed exercises are as follows:
 
 Exercise 1
 
