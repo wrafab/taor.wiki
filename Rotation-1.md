@@ -61,3 +61,23 @@ Exercise 15
 
 ![Exercise 15 ](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_0007.JPG)
 
+Exercise 16
+
+![Exercise 16](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_9980.JPG)
+
+Exercise 17
+
+![Exercise 17](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_9983.JPG)
+
+Exercise 18
+
+![Exercise 18](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_9984.JPG)
+
+Exercise 19
+
+![Exercise 19](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_9986.JPG)
+
+Exercise 20
+
+![Exercise 20](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_9985%20-%20Copy.JPG)
+
