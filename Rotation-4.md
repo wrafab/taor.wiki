@@ -6,13 +6,13 @@ For the Bluetooth LE I completed all four projects:
 
 The first one is a smart switch that can switch on or off an LED from a phone. Here are a screenshot of my phone and the actual LED circuit:
 
-![Screenshot](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2189.PNG)
+![Screenshot](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2189_opt.png)
 
 ![Circuit](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2190.JPG)
 
 The second one is the BLE lock, where I can unlock the lock with my phone. These are the screenshot of my phone for unlocking and the unlocked lock.
 
-![Lockscreen](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2195.PNG)
+![Lockscreen](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2195_opt.png)
 
 ![Lock](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2196.JPG)
 
@@ -30,16 +30,16 @@ The final one is the NeoPixel LED that can change in color and brightness. I set
 
 And this is the hex code I used for colors:
 
-![Code](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2200.PNG)
+![Code](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2200_opt.png)
 
 I then changed the brightness for the light: 
 
-![Code2](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2204.PNG)
+![Code2](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2204_opt.png)
 
 ![Brightness](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2201.JPG)
 
 Finally I turned the lights off with my phone:
 
-![Code3](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2202.PNG)
+![Code3](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2202_opt.png)
 
 ![Off](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2203.JPG)
