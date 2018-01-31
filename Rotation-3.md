@@ -1,4 +1,4 @@
-In this rotation we covered both soldering and bluetooth BLE circuits. For the soldering part, we finished three projects: the first one is a voice controller with the LEDs of different color that measures the loudness. The schematics is as follows: 
+In this rotation we covered soldering. For the soldering part, we finished three projects: the first one is a voice controller with the LEDs of different color that measures the loudness. The schematics is as follows: 
 
 ![Schematics](https://github.com/wrafab/taor/blob/gh-pages/advfab/schem1.png)
 
