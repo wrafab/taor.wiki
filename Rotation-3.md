@@ -8,8 +8,10 @@ Unfortunately, due to my bad soldering, the sensor does not work, but the real p
 
 ![Voice Controller](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2184.JPG)
 
-The second soldering project we did was the LCD clock encased in a plastic chamber. 
+The second soldering project we did was the LCD clock encased in a plastic chamber.
+ 
 The product is [here](https://youtu.be/eGamGEnUTdw).
+
 In the circuit, the photoresistor and the thermistor respond to change in light and temperature with change in resistance, which will in turn change the voltage in the integrated circuits. The IC then recognizes the changes and calculate out the value for temperature and brightness.
 The integrated circuit is a electric circuit that is packed tightly into a microchip. Since there are many transistors, the circuit could regulate the output voltage to each pin. In this project, IC controls to four LCDs to display different numbers.
 
