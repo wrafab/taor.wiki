@@ -1,1 +1,1 @@
-5
+This week we started with the Adabox 002 kit and constructed our own Bluetooth LE robots. The basic robot construction (controlled by my phone via the adafruit app) can be viewed [here](https://youtu.be/CcQz4SHgHMQ).
