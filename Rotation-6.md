@@ -28,4 +28,5 @@ I also added the bluetooth control to the goggles. Here is the [video](https://y
 
 The goggles have 16 LEDs attached to the NeoPixel ring, and the microprocessor tells each LED whether to light up or not and what color it should emit. 
 
-My fourth project is the 
+My fourth project is the LED strip sound meter. The link is [here](https://youtu.be/M1FvnORRErA).
+
