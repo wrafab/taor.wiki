@@ -30,3 +30,7 @@ The goggles have 16 LEDs attached to the NeoPixel ring, and the microprocessor t
 
 My fourth project is the LED strip sound meter. The link is [here](https://youtu.be/M1FvnORRErA).
 
+My final LED project is using the LED MAX7219 matrix to run two animations. Although I did find a library for the matrix, I could not make the adjustment that allow the four pieces to show one animation together; the pieces just display their animation independently.
+
+The first animation is [daft punk](https://youtu.be/UkIjO7EMYKc) and the second animation is [pac man](https://youtu.be/v1BhLNk0e-I).
+
