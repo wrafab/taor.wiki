@@ -1,4 +1,4 @@
-In this rotation we are working on LED projects. **My first project is an acrylic board lighted from the bottom.** This is my [design](https://github.com/wrafab/taor/blob/gh-pages/advfab/LED.cdr):
+In this rotation we are working on LED projects. **My first project is an acrylic board lighted from the bottom.** I tried to play off of the quote from _2001: A Space Odyssey_. This is my [design](https://github.com/wrafab/taor/blob/gh-pages/advfab/LED.cdr):
 
 ![Design](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2229.JPG)
 
