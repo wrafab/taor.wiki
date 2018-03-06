@@ -2,3 +2,12 @@ This rotation we are constructing a clock with laser-cut dial and pendulum. I de
 
 The design is [here](https://github.com/wrafab/taor/blob/gh-pages/advfab/Clock.cdr). 
 
+After printing it out, I spray painted the clock with the mask on.
+
+![Mask](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2257.JPG)
+
+However, I did not clamp the mask tight enough on the clock dial, and the paint just floated around.
+
+![Dial](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2258.JPG)
+
+But the clock can still run with a battery, so not all is lost.
