@@ -11,3 +11,7 @@ However, I did not clamp the mask tight enough on the clock dial, and the paint 
 ![Dial](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2258.JPG)
 
 But the clock can still run with a battery, so not all is lost.
+
+I also tried to construct a quartz clock with pendulum, but the inset pendulum was too heavy to swing, so I used a paper pendulum instead.
+
+Here is a [video](https://youtu.be/m-U2tqBDjWI) of it.
