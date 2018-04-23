@@ -7,3 +7,7 @@ For the shopbot, I designed a sign using VCarve that presents the logo of a comp
 ![OG](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2281.JPG)
 
 The file is [here](https://github.com/wrafab/taor/blob/gh-pages/advfab/OG.crv).
+
+Finally, I sublimated a mousepad. The picture is below.
+
+![Mousepad](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2286.JPG)
