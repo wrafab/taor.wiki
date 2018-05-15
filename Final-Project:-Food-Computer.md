@@ -10,3 +10,7 @@ This is the inside of the enclosure where we have two fans and four light bulbs.
 This is one of the seeds that germinated on the second day we put them into the rockwool.
 
 ![Seed](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2301.JPG)
+
+After 4 days, we transferred the rockwool wells into the cups on the lids and added nutrients to the reservoir. The saplings look like this:
+
+![Saplings](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2302.JPG)
