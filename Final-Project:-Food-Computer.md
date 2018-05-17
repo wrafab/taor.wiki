@@ -14,3 +14,7 @@ This is one of the seeds that germinated on the second day we put them into the 
 After 4 days, we transferred the rockwool wells into the cups on the lids and added nutrients to the reservoir. The saplings look like this:
 
 ![Saplings](https://github.com/wrafab/taor/blob/gh-pages/advfab/IMG_2302.JPG)
+
+On the seventh day, we discovered that some of the cups are not low enough to reach to water supply. Thus, we cut four strips around each hole on the cover so that the cup could sink deeper down. 
+
+
